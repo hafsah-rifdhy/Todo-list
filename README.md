@@ -24,11 +24,6 @@ https://hafsah-rifdhy.github.io/todo-list-pro/
 
 ![Dark Mode](screenshots/dark-mode.png)
 
-### 📱 Mobile View
-
-![Mobile View](screenshots/mobile-view.png)
-
----
 
 ## ✨ Features
 

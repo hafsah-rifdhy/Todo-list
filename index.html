@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>To-Do List Pro</title>
+
+    <!-- Google Font -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+
+    <div class="header">
+
+        <div>
+
+            <h1>
+                <i class="fa-solid fa-note-sticky"></i>
+                My To-Do List
+            </h1>
+
+            <p id="todayDate"></p>
+
+        </div>
+
+        <button id="themeToggle">
+
+            🌙
+
+        </button>
+
+    </div>
+
+    <!-- ADD TASK -->
+
+    <div class="input-area">
+
+        <input
+            type="text"
+            id="taskInput"
+            placeholder="What do you need to do?">
+
+        <button id="addBtn">
+
+            <i class="fa-solid fa-plus"></i>
+
+            Add
+
+        </button>
+
+    </div>
+
+    <!-- EXTRA DETAILS -->
+
+    <div class="extra-inputs">
+
+        <input
+            type="date"
+            id="dueDate">
+
+        <select id="priority">
+
+            <option value="Low">🟢 Low</option>
+
+            <option value="Medium">🟡 Medium</option>
+
+            <option value="High">🔴 High</option>
+
+        </select>
+
+        <select id="category">
+
+            <option value="Study">📚 Study</option>
+
+            <option value="Work">💼 Work</option>
+
+            <option value="Personal">🏠 Personal</option>
+
+            <option value="Other">📌 Other</option>
+
+        </select>
+
+    </div>
+
+    <!-- SEARCH -->
+
+    <input
+
+        type="text"
+
+        id="searchInput"
+
+        placeholder="🔍 Search tasks...">
+
+    <!-- PROGRESS -->
+
+    <div class="progress-section">
+
+        <div class="progress-info">
+
+            <span>Progress</span>
+
+            <span id="progressText">
+
+                0%
+
+            </span>
+
+        </div>
+
+        <div class="progress-bar">
+
+            <div id="progressFill"></div>
+
+        </div>
+
+    </div>
+
+    <!-- FILTERS -->
+
+    <div class="filters">
+
+        <button class="filter active" data-filter="all">
+
+            All
+
+        </button>
+
+        <button class="filter" data-filter="active">
+
+            Active
+
+        </button>
+
+        <button class="filter" data-filter="completed">
+
+            Completed
+
+        </button>
+
+    </div>
+
+    <!-- TASKS -->
+
+    <ul id="taskList"></ul>
+
+    <!-- EMPTY MESSAGE -->
+
+    <div id="emptyState">
+
+        <i class="fa-regular fa-face-smile"></i>
+
+        <h2>No Tasks Yet</h2>
+
+        <p>Add your first task to get started!</p>
+
+    </div>
+
+    <!-- STATISTICS -->
+
+    <div class="stats">
+
+        <div class="card">
+
+            <h2 id="totalTasks">0</h2>
+
+            <p>Total</p>
+
+        </div>
+
+        <div class="card">
+
+            <h2 id="completedTasks">0</h2>
+
+            <p>Completed</p>
+
+        </div>
+
+        <div class="card">
+
+            <h2 id="pendingTasks">0</h2>
+
+            <p>Pending</p>
+
+        </div>
+
+    </div>
+
+    <!-- ACTIONS -->
+
+    <div class="actions">
+
+        <button id="clearCompleted">
+
+            <i class="fa-solid fa-check"></i>
+
+            Clear Completed
+
+        </button>
+
+        <button id="deleteAll" class="danger">
+
+            <i class="fa-solid fa-trash"></i>
+
+            Delete All
+
+        </button>
+
+    </div>
+
+</div>
+
+<!-- TOAST -->
+
+<div id="toast"></div>
+
+<!-- CONFETTI -->
+
+<div id="celebration">
+
+    🎉 Congratulations! You completed every task! 🎉
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
